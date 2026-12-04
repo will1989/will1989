@@ -11,7 +11,7 @@
 **OpenSkills** — 一套自包含、可机读、可校验的通用 Agent Skills 规范。一个技能目录拿走就能用，任何支持 `SKILL.md` 的运行时都能直接读取执行。
 [打开仓库 →](https://github.com/will1989/open-skills)
 
-**全球资源速递 (Global Resource Express)** — 每日领域动态加 9 类可核验资源清单，把"去哪里找"变成结构化输出。
+**全球资源速递 (Global Resource Express)** — 把「每日领域动态 + 9 类可核验资源清单」的作业规则做成能真跑的系统，不只是静态清单：内置 `last30days` 引擎，零依赖 clone 即跑，Actions 定时采集或容器即时运行。
 [看在线版 →](https://will1989.github.io/global-resource-express/) · [源码 →](https://github.com/will1989/global-resource-express)
 
 ---
