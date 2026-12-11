@@ -54,6 +54,6 @@
 
 <img src="assets/wechat-qrcode.jpg" alt="公众号二维码：手机微信扫码关注" width="200" />
 
-[知识星球](https://wx.zsxq.com/group/48882451125428) · [X](https://x.com/willwu005) · [更多项目](https://github.com/will1989?tab=repositories)
+[知识星球](https://wx.zsxq.com/group/48882451125428) · [X](https://x.com/will_i_am_51) · [更多项目](https://github.com/will1989?tab=repositories)
 
 合作联系：[zfw1989@gmail.com](mailto:zfw1989@gmail.com)
