@@ -50,9 +50,9 @@
 
 聊前端架构、工程化、Agent、AI 落地，欢迎开 Issue 或 Discussion。
 
-<img src="assets/wechat-qrcode.jpg" alt="公众号二维码：手机微信扫码关注" width="200" />
+**公众号**：用微信扫码关注；手机上不方便扫码，可以 [点这里打开二维码大图](https://github.com/will1989/will1989/blob/main/assets/wechat-qrcode.jpg)，再长按识别。
 
-**公众号**：微信扫码关注。手机上看不方便扫码，可以点下面的文字链接。
+<img src="assets/wechat-qrcode.jpg" alt="公众号二维码：手机微信扫码关注" width="200" />
 
 [知识星球](https://wx.zsxq.com/group/48882451125428) · [X](https://x.com/willwu005) · [更多项目](https://github.com/will1989?tab=repositories)
 
