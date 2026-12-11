@@ -21,7 +21,7 @@
 **MiCar 遥控** — 小米吉姆尼遥控车的开源网页 / 小程序方案。基于 Web Bluetooth 的零依赖单页应用，横屏双手柄、20Hz 保活、遥测日志，打开网页就能控车。
 [在线体验 →](https://will1989.github.io/micar/) · [源码 →](https://github.com/will1989/micar)
 
-**WolfJudge** — 轻量可离线运行的网页工具，PWA，开箱即用，不用安装。
+**WolfJudge** — 狼人杀畅玩指南：角色词典、板子配置、法官助手与结算模拟，离线可用的 PWA。
 [在线体验 →](https://will1989.github.io/WolfJudge/) · [源码 →](https://github.com/will1989/WolfJudge)
 
 ---
@@ -49,6 +49,10 @@
 这里会持续放三样东西：可复用的架构与工程化实践（附真实取舍）、Agent Skills 与 AI 辅助研发的第一手记录、以及能直接跑的作品。
 
 聊前端架构、工程化、Agent、AI 落地，欢迎开 Issue 或 Discussion。
+
+<img src="assets/wechat-qrcode.jpg" alt="公众号二维码：手机微信扫码关注" width="200" />
+
+**公众号**：微信扫码关注。手机上看不方便扫码，可以点下面的文字链接。
 
 [知识星球](https://wx.zsxq.com/group/48882451125428) · [X](https://x.com/willwu005) · [更多项目](https://github.com/will1989?tab=repositories)
 
