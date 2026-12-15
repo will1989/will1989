@@ -6,7 +6,7 @@
 
 > 十多年一线留下的习惯没变：先把边界和默认值定对，再谈实现；能让工具自动做的事，就别让人重复做。
 
-[正在上线：Wokwise](https://youandme.pub/) · [全部项目](https://github.com/will1989?tab=repositories) · [写邮件](mailto:zfw1989@gmail.com)
+[最近上线：Wokwise](https://youandme.pub/) · [全部项目](https://github.com/will1989?tab=repositories) · [写邮件](mailto:zfw1989@gmail.com)
 
 ---
 
