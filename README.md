@@ -8,6 +8,9 @@
 
 ## 最近在做
 
+**You & Me Kitchen** — 教外国人做中餐的英文交互课程（English-first / local-first）。中餐申遗成功，正是把家常菜与饮食文化讲给世界的窗口：6 节课、16 道菜、跟做计时器与备料清单，离线也能用。眼下在做「厨房里的食养传统」文化小专题——讲来历、食材、味道与节气，把食养当食物与文化来写；疾病功效、宝宝药膳、自测配膳先不碰，先看用户是否感兴趣。
+[在线体验 →](https://will1989.github.io/youandme.kitchen/) · [源码 →](https://github.com/will1989/youandme.kitchen)
+
 **OpenSkills** — 一套自包含、可机读、可校验的通用 Agent Skills 规范。一个技能目录拿走就能用，任何支持 `SKILL.md` 的运行时都能直接读取执行。
 [打开仓库 →](https://github.com/will1989/open-skills)
 
